@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+keystore.properties
+*.jks
+*.keystore
+PLAY_STORE_NEXT_STEPS.md
+PLAY_STORE_CHECKLIST.md
